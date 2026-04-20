@@ -1,0 +1,56 @@
+terraform.tfvars
+
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfvars
+*.tfvars.json
+*.pem
+*.tfplan
+crash.log
+
+# Secrets / env
+.env
+
+# Binaries / executables
+*.exe
+*.out
+*.bin
+
+# Go
+/bin/
+/vendor/
+*.exe
+*.out
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Go build outputs (common names)
+bootstrap
+web-service-gin
+web-service-gin.exe
+
+
+
+
+# Terraform lock file SHOULD be committed
+# (so do NOT ignore .terraform.lock.hcl)
+
+ 
+ #   i g n o r e   d o c k e r   i m a g e   t a r b a l l s 
+ 
+ * . t a r 
+ 
+ . t m p - * 
+ 
+ 
+# ignore generated binaries / tar exports
+HW2/docker-gs-ping-main/*.tar
+HW2/docker-gs-ping-main/.tmp-*
+HW1b/web-service-gin/web-service-gin*
