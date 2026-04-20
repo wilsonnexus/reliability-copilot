@@ -62,7 +62,7 @@ The project is meant to answer three main systems questions:
 
 ## Code and Project Management Links
 
-- **Repo:** https://github.com/wilsonnexus/Building-Scalable-Distributed-Systems/tree/main/FinalProject/reliability-copilot
+- **Repo:** https://github.com/wilsonnexus/reliability-copilot
 - **GitHub Project Board:** https://github.com/users/wilsonnexus/projects/2/views/1
 
 ## Final note
